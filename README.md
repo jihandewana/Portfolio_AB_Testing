@@ -59,3 +59,6 @@ Rather than evaluating conversion rates in isolation, this analysis employs a du
 ├── notebook/
 │   └── AB_Testing_Analysis.ipynb # Complete analysis & visualizations
 └── README.md                    # Executive project documentation
+```
+## 📖  Interactive Notebook
+Explore the full analysis and dataset on [Kaggle Notebook](https://www.kaggle.com/code/jihandewana/a-b-testing-revenue-impact-analysis).
